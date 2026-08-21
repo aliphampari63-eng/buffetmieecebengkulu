@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Location &amp; Contact - Pangsit Bengkulu</title>
+<link rel="stylesheet" href="contact.css" />
+<script src="pangsit.js"></script>
+ <script src="animasi.js"></script>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <div class="brand">Buffet Pangsit Ece</div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="testimoni.html">testimoni</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html" class="active">Location</a>
+      </div>
+      <div class="nav-actions">
+        <button class="btn btn-primary">Order Now</button>
+        <button class="mobile-menu-toggle" aria-label="Buka menu" aria-expanded="false" onclick="document.querySelector('.mobile-nav').classList.toggle('open')">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-nav">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="testimoni.html">testimoni</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html" class="active">Location</a>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Map Hero: iframe kini mengisi penuh area, tanpa width/height tetap -->
+    <section class="map-hero">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3980.9521290808975!2d102.29509627427836!3d-3.820410896153402!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e36ba811f0652fb%3A0x18721e395e4b14e4!2sBuffet%20Pangsit%20Ece!5e0!3m2!1sid!2sid!4v1786880947607!5m2!1sid!2sid"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen
+        title="Peta lokasi Pangsit Bengkulu"
+      ></iframe>
+      <div class="map-info-card">
+        <h2 class="headline-md">Temukan Kami</h2>
+        <p>Jl. Belimbing No.8, Jl. Gedang, Kec. Gading Cemp., Kota Bengkulu. <br /> Kota Bengkulu, 38115</p>
+        <a href="#" class="get-directions">
+          <span class="material-symbols-outlined fill">directions</span>
+          Dapatkan petunjuk arah
+        </a>
+      </div>
+    </section>
+
+    <section class="location-section">
+      <div class="location-grid">
+        <!-- Info Column -->
+        <div class="info-column">
+
+          <!-- Mobile Map Card -->
+          <div class="mobile-map-card">
+            <h2 class="headline-lg-mobile">Find Us</h2>
+            <p>Jl. Belimbing No.8, Jl. Gedang, Kec. Gading Cemp., Kota Bengkulu.<br />Kota Bengkulu, 38115</p>
+            <a href="#" class="get-directions">
+              <span class="material-symbols-outlined fill">directions</span>
+              Get Directions
+            </a>
+          </div>
+
+          <!-- Opening Hours -->
+          <div class="info-card">
+            <div class="info-card-header">
+              <span class="icon-circle tertiary"><span class="material-symbols-outlined">schedule</span></span>
+              <h3>Jam Operasional</h3>
+            </div>
+            <ul class="hours-list">
+              <li><span>Senin - Jumat</span><span class="value">10:00 - 21:00</span></li>
+              <li><span>Sabtu - Mingguy</span><span class="value">09:00 - 22:00</span></li>
+              <li><span>Hari Libur Nasional</span><span class="closed">Closed</span></li>
+            </ul>
+          </div>
+
+          <!-- Contact & Social -->
+          <div class="info-card">
+            <div class="info-card-header">
+              <span class="icon-circle secondary"><span class="material-symbols-outlined">call</span></span>
+              <h3>Hubungi kami</h3>
+            </div>
+            <a href="tel:+6281234567890" class="contact-row">
+              <span class="material-symbols-outlined">phone_iphone</span>
+              <div>
+                <p class="contact-label">Delivery &amp; Reservations</p>
+                <p class="contact-value">+62 812 3456 7890</p>
+              </div>
+            </a>
+            <div class="divider-line"></div>
+            <div class="social-row">
+              <a href="#" class="social-icon" aria-label="Instagram"><span class="material-symbols-outlined">camera_alt</span></a>
+              <a href="#" class="social-icon" aria-label="Facebook"><span class="material-symbols-outlined">thumb_up</span></a>
+              <span class="body-md">@pangsitbengkulu</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Photo Carousel Column (menggantikan form pesan) -->
+        <div class="photo-carousel" id="photoCarousel">
+          <div class="carousel-track" id="carouselTrack">
+            <div class="carousel-slide">
+              <img src="mie1.jpg" alt="Suasana kedai Pangsit Bengkulu">
+              <div class="carousel-caption">
+                <span class="tag"> Mie Andalan</span>
+                <h3>Hangat &amp; Nyaman untuk Keluarga</h3>
+              </div>
+            </div>
+            <div class="carousel-slide">
+              <img src="mie2.jpg" alt="Pangsit rebus kuah kaldu">
+              <div class="carousel-caption">
+                <span class="tag">Menu Favorit</span>
+                <h3>Pangsit Rebus Kuah Kaldu</h3>
+              </div>
+            </div>
+            <div class="carousel-slide">
+              <img src="mie3.jpg" alt="Pangsit goreng renyah">
+              <div class="carousel-caption">
+                <span class="tag">Best Seller</span>
+                <h3>Pangsit Goreng Renyah</h3>
+              </div>
+            </div>
+            <div class="carousel-slide">
+              <img src="mie4.jpg" alt="Dekorasi kedai Pangsit Bengkulu">
+              <div class="carousel-caption">
+                <span class="tag">Galeri</span>
+                <h3>Sudut Favorit Pelanggan</h3>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-dots" id="carouselDots"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">Buffet Pangsit Ece</div>
+      <nav class="footer-links">
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html" style="color: var(--color-primary); font-weight: 700;">Location</a>
+        <a href="#">Privacy Policy</a>
+      </nav>
+      <div class="footer-copyright">© 2024 Pangsit Bengkulu. Traditional Taste, Modern Heart.</div>
+    </div>
+  </footer>
+
+  <script src="pangsit.js"></script>
+  <script>
+    // Galeri foto otomatis bergeser (auto-slide carousel)
+    (function () {
+      const track = document.getElementById('carouselTrack');
+      const dotsWrap = document.getElementById('carouselDots');
+      if (!track || !dotsWrap) return;
+
+      const slides = track.querySelectorAll('.carousel-slide');
+      let current = 0;
+      let timer = null;
+      const INTERVAL = 4000; // jeda antar geser (ms)
+
+      slides.forEach((_, i) => {
+        const dot = document.createElement('button');
+        dot.className = 'carousel-dot' + (i === 0 ? ' active' : '');
+        dot.setAttribute('aria-label', 'Slide ' + (i + 1));
+        dot.addEventListener('click', () => goTo(i));
+        dotsWrap.appendChild(dot);
+      });
+      const dots = dotsWrap.querySelectorAll('.carousel-dot');
+
+      function goTo(index) {
+        current = (index + slides.length) % slides.length;
+        track.style.transform = 'translateX(-' + (current * 100) + '%)';
+        dots.forEach((d, i) => d.classList.toggle('active', i === current));
+      }
+
+      function next() {
+        goTo(current + 1);
+      }
+
+      function start() {
+        timer = setInterval(next, INTERVAL);
+      }
+
+      function stop() {
+        clearInterval(timer);
+      }
+
+      start();
+      const carousel = document.getElementById('photoCarousel');
+      carousel.addEventListener('mouseenter', stop);
+      carousel.addEventListener('mouseleave', start);
+    })();
+  </script>
+</body>
+</html>
